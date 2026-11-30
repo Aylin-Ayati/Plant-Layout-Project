@@ -82,5 +82,5 @@ Microsoft Excel (formulas for coordinates, distances and moment).
 ## Team
 Sharif University of Technology, Department of Industrial Engineering
 
-- Raha Sajjadifar
+- Raha Sajadifar
 - Aylin Ayati
